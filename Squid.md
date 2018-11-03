@@ -25,3 +25,5 @@
 * 以下の行を追加する。  
 `acl password proxy_auth REQUIRED`  
 `http_access allow password`  
+
+## SSL Bumpの設定
