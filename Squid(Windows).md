@@ -52,7 +52,7 @@ htpasswdコマンドはApacheをインストールすれば付いてくる。
 `acl step1 at_step SslBump1`  
 `ssl_bump peek step1`  
 `ssl_bump bump all`  
-`sslcrtd_program D:\Squid\lib\squid\ssl_crtd -s [Squidのインストール先]\var\cache\squid_ssldb -M 4MB`  
+`sslcrtd_program [Squidのインストール先]\lib\squid\ssl_crtd -s [Squidのインストール先]\var\cache\squid_ssldb -M 4MB`  
 `sslproxy_options NO_SSLv2,NO_SSLv3,SINGLE_DH_USE`  
 `sslproxy_cipher ECDH+ECDSA+AESGCM:EECDH+aRSA+AESGCM:EECDH+ECDSA+SHA384:EECDH+ECDSA+SHA256:EECDH+aRSA+SHA384:EECDH+aRSA+SHA256:EECDH+aRSA+RC4:EECDH:EDH+aRSA:HIGH:!RC4:!aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP:!DSS`
 
