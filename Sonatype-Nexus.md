@@ -1,3 +1,7 @@
+# Sonatype Nexusについての設定
+インハウスリポジトリを立てるのに便利なライブラリ。  
+有償版もあるが、今回はOSS版を利用する。
+
 ## ダウンロード
 Nexus Repository OSS(<https://www.sonatype.com/nexus-repository-oss>)をダウンロード。
 
