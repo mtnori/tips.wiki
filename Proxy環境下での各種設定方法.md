@@ -19,3 +19,8 @@ Java 8 Update 111 からBASIC認証が禁止されたのでこの対応が必要
 ### Gradle
 ### RubyGems
 ### NPM
+
+## 追記
+Gladlewのようなものは例外として、NpmやGemsのようなものは、  
+Sonatype Nexus あたりを使ってサードパーティ製ライブラリを  
+キャッシュさせた方が手間がかからないと思う。
