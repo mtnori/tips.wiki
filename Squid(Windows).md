@@ -35,9 +35,9 @@ htpasswdコマンドはApacheをインストールすれば付いてくる。
 傍受することができる。
 
 * 自己署名証明書を作成する  
-  * 秘密鍵
+  * 秘密鍵  
 `openssl req -new -newkey rsa:2048 -sha256 -days 3650 -nodes -x509 -keyout squidCA.pem -out squidCA.pem`  
-  * 公開鍵
+  * 公開鍵  
 `openssl x509 -in squidCA.pem -outform DER -out squidCA.der`
 
 * 以下のファイルを編集する。  
