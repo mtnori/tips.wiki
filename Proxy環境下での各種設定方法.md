@@ -2,6 +2,8 @@
 * SSL Bumpの設定とBASIC認証を設定した想定
 
 ### Gradlew
+Gladle wrapper。gradleがクライアントマシンに入っていなければ、指定されたバージョンをインストールする仕組み。
+
 1. JREのlib/security/cacertsを任意の場所にコピーして使う(直接使っても良いのかも)  
 1. プロキシサーバの自己証明書をcacertsストアに追加する  
 cacertsファイルのある場所に移動後、以下を実行  
