@@ -13,7 +13,7 @@ htpasswdコマンドはApacheをインストールすれば付いてくる。
 * 以下のファイルを編集する。  
 [Squidのインストール先]\Squid\etc\squid\squid.conf  
 
-* 以下の行を追加する。  
+  * 以下の行を追加する。  
 `# BASIC認証`  
 `auth_param basic program D:\Squid\lib\squid\basic_ncsa_auth.exe [htpasswdのパス(相対パスでも可？)]`  
 `auth_param basic children 5`  
@@ -21,11 +21,11 @@ htpasswdコマンドはApacheをインストールすれば付いてくる。
 `auth_param basic credentialsttl 2 hours`  
 `auth_param basic casesensitive off`  
 
-* 以下の行をコメントアウトする。    
+  * 以下の行をコメントアウトする。    
 `#http_access allow localnet`  
 `#http_access allow localhost`  
 
-* 以下の行を追加する。  
+  * 以下の行を追加する。  
 `acl password proxy_auth REQUIRED`  
 `http_access allow password`  
 
@@ -54,3 +54,5 @@ htpasswdコマンドはApacheをインストールすれば付いてくる。
 
   * 以下の行をコメントアウトする。  
 `#http_port 3128`
+
+* squidCA.der(公開鍵)をブラウザやCLIツールに設定して利用する。
