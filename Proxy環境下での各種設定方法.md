@@ -16,6 +16,9 @@ Java 8 Update 111 からBASIC認証が禁止されたのでこの対応が必要
 `set DEFAULT_JVM_OPTS="-Djdk.http.auth.tunneling.disabledSchemes=\"\""`
 1. gradlewコマンドを実行して、gradleがダウンロードされるか確認する
 
+1. こんなことをしなくても、gradle-wrapper.propertiesのdistributionUrlを  
+ファイルサーバのパスに書き換えればオフラインで動くのかもしれない
+
 ### Gradle
 ### RubyGems
 ### NPM
