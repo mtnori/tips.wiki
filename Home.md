@@ -1,1 +1,1 @@
-Welcome to the memo wiki!
+役に立ちそうなTips
