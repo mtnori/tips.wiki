@@ -44,13 +44,13 @@ htpasswdコマンドはApacheをインストールすれば付いてくる。
 [Squidのインストール先]\Squid\etc\squid\squid.conf  
 
   * 以下の行を追加する。  
-`http_port 3128 ssl-bump generate-host-certificates=on dynamic_cert_mem_cache_size=4MB cert=D:\Squid\etc\squid\ssl_cert\squidCA.pem`  
+`http_port 3128 ssl-bump generate-host-certificates=on dynamic_cert_mem_cache_size=4MB cert=[squidCA.pemのあるパス]`  
 `acl step1 at_step SslBump1`  
 `ssl_bump peek step1`  
 `ssl_bump bump all`  
-`sslcrtd_program D:\Squid\lib\squid\ssl_crtd -s D:\Squid\var\cache\squid_ssldb -M 4MB`  
+`sslcrtd_program D:\Squid\lib\squid\ssl_crtd -s [Squidのインストール先]\var\cache\squid_ssldb -M 4MB`  
 `sslproxy_options NO_SSLv2,NO_SSLv3,SINGLE_DH_USE`  
 `sslproxy_cipher ECDH+ECDSA+AESGCM:EECDH+aRSA+AESGCM:EECDH+ECDSA+SHA384:EECDH+ECDSA+SHA256:EECDH+aRSA+SHA384:EECDH+aRSA+SHA256:EECDH+aRSA+RC4:EECDH:EDH+aRSA:HIGH:!RC4:!aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP:!DSS`
 
-  * 以下の行をコメントアウトする。
+  * 以下の行をコメントアウトする。  
 `#http_port 3128`
