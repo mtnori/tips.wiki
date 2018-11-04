@@ -34,6 +34,9 @@ htpasswdコマンドはApacheをインストールすれば付いてくる。
 公開鍵の利用を強制させることで、Proxyサーバ内でhttps通信を  
 傍受することができる。
 
+* 以下のサイトからOpenSSLをインストールする  
+[https://wiki.openssl.org/index.php/Binaries](https://wiki.openssl.org/index.php/Binaries)  
+
 * 自己署名証明書を作成する  
   * 秘密鍵  
 `openssl req -new -newkey rsa:2048 -sha256 -days 3650 -nodes -x509 -keyout squidCA.pem -out squidCA.pem`  
