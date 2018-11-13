@@ -8,10 +8,14 @@
 * コマンドプロンプトを開き「php --v」と打って、バージョンが返ってくればOK。
 
 ## Componserのインストール
-Proxyを通さなくてはいけない場合は、インストールの途中で設定を入力できるタイミングがある。
-BASIC認証もある場合は、以下のように書く。
-(例：http://[ユーザ名]:[パスワード]@[プロキシサーバのホスト名]:[プロキシサーバのポート番号]/)
+Proxyを通さなくてはいけない場合は、インストールの途中で設定を入力できるタイミングがある。  
+BASIC認証もある場合は、以下のように書く。  
+(例：http://[ユーザ名]:[パスワード]@[プロキシサーバのホスト名]:[プロキシサーバのポート番号]/)  
+![](https://github.com/mtnori/tips/blob/master/composer_proxy.png)
 
-更に、SSL Bumpされている場合は、php.iniに以下の記述が必要になる。
-curl.cainfo=[証明書のフルパス]
-openssl.cafile=[証明書のフルパス]
+更に、SSL Bumpされている場合は、php.iniに以下の記述が必要になる。  
+curl.cainfo=[証明書のフルパス]  
+openssl.cafile=[証明書のフルパス]  
+
+インストールが終わると以下のようになる。  
+![](https://github.com/mtnori/tips/blob/master/finish.png)
