@@ -15,9 +15,9 @@ Spring公式が用意している雛形を作るサイトSpring Initializr([http
     Springが提供している統合開発環境。Eclipseのカスタマイズ版。  
     Javaの場合は基本的にこれを使うと良いと思う。
   * IntelliJ IDEA([https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/))  
-    JetBrains社の有償の統合開発環境。Ultimate版は有償だが、無償のCommunity版が存在する。  
-    Communitiy版はJavaEE環境をサポートしていないので、サーブレットを扱うことができないし、  
-    自前でSpringプロジェクトを作ることができない。・・・が、Spring BootならばTomcat内蔵かつ、  
-    前述したSpring Initializrを使う抜け道があるので、このIDEを利用することができる。  
-    なお、開発言語でJavaではなく、Kotlinを使用する場合、絶対にIntelliJ IDEAを使うべき。  
+    JetBrains社の有償の統合開発環境。Ultimate版は有償だが、無償のCommunity版が存在する。
+    Communitiy版はJavaEE環境をサポートしていないので、サーブレットを扱うことができないし、
+    自前でSpringプロジェクトを作ることができない。・・・が、Spring BootならばTomcat内蔵かつ、
+    前述したSpring Initializrを使う抜け道があるので、このIDEを利用することができる。
+    なお、開発言語でJavaではなく、Kotlinを使用する場合、絶対にIntelliJ IDEAを使うべき。
     KotlinはJetBrains社の開発言語なので、とても相性が良いし、ほかのIDEのKotlinプラグインは不安定なため。
