@@ -27,7 +27,11 @@ composer利用時に以下環境変数を設定する。
 set http_proxy="http://hoge:hoge@locahost:3128/"  
 set https_proxy="http://hoge:hoge@locahost:3128/"
 
-## Larabel
+## Laravelのインストール
 PHPのWebフレームワーク。多分、今一番利用ユーザーが多い。  
 composerを使えば一発でインストールできる。  
+あとは、公式サイトに沿ってやってみる。
 `composer create-project laravel/laravel your-project-name --prefer-dist`
+
+## Laravelの特色
+* 開発サーバを`php artisan serve`で起動可能。
