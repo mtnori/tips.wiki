@@ -28,6 +28,6 @@ set http_proxy="http://hoge:hoge@locahost:3128/"
 set https_proxy="http://hoge:hoge@locahost:3128/"
 
 ## Larabel
-PHPのWebフレームワーク。多分、今一番利用ユーザーが多い。
-composerを使えば一発でインストールできる。
+PHPのWebフレームワーク。多分、今一番利用ユーザーが多い。  
+composerを使えば一発でインストールできる。  
 `composer create-project laravel/laravel your-project-name --prefer-dist`
